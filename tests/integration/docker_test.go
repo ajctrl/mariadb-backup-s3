@@ -21,7 +21,7 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/s3/types"
 )
 
-const defaultMariaDBTestImage = "mariadb:11.4.14@sha256:3142de550b6cd60c30636e2b260eb2f923fe10a5675e88dc86a8ea09eacda8c5"
+const defaultMariaDBTestImage = "mariadb:11.4.14@sha256:221c31c85c2243416cd7067326bc803694243bcf1d1edd3e655bee3e3124a476"
 const defaultS3TestImage = "docker.io/jcometki/minio:RELEASE.2025-09-07T16-13-09Z-multiarch@sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e"
 
 // TestDockerBackupRestore requires a local Docker daemon and an already-built
